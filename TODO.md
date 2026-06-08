@@ -6,7 +6,7 @@ Ca sa putem face asta, trebuie sa avem Login si Identity Management.
 
 2. Feedback entry  
 Dupa ce au calculat si turnat, ii convingem cumva sa se intoarca in aplicatie sa scrie cat a fost consumul real.  
-Daca a fost o eroare mare, ne putem trimmite o notificare automata, sa ne uitam si noi la proiect sa vedem ce s-a intamplat.  
+Daca a fost o eroare mare, ne putem trimmite o notificare automata, sa ne uitam si noi la proiect sa vedem ce s-a intamplat.
 Si poate chiar le dam un loc in care sa isi faca notite in aplicatie, cu informatii ce cred ei ca a fost cauza eroarii.  
 
 3. **DONE** Teste automate  
