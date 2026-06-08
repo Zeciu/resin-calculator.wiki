@@ -22,4 +22,5 @@ Dar asta presupuna sa avem login si identity management.
 
 7. GDPR compliance
 
-
+8. Imaginea este integrata in JSON-ul proiectului.
+Cand facem punctul 1, trebuie sa o salvam separat, face JSON-ulul sa fie prea mare, fara niciun motiv.
