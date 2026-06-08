@@ -8,7 +8,7 @@ Dupa ce au calculat si turnat, ii convingem cumva sa se intoarca in aplicatie sa
 Daca a fost o eroare mare, ne putem trimmite o notificare automata, sa ne uitam si noi la proiect sa vedem ce s-a intamplat
 Si poate chiar le dam un loc in care sa isi faca notite in aplicatie, cu informatii ce cred ei ca a fost cauza eroarii.
 
-3. Teste automate
+3. **DONE** Teste automate
 Ca sa putem face publicare automata
 
 4. Sa publicam aplicatia automat cu conditia sa fi trecut testele.
