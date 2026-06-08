@@ -24,3 +24,6 @@ Dar asta presupuna sa avem login si identity management.
 
 8. Imaginea este integrata in JSON-ul proiectului.
 Cand facem punctul 1, trebuie sa o salvam separat, face JSON-ulul sa fie prea mare, fara niciun motiv.
+
+9. Trebuie sa schimb scriptul de deployment ca suge.
+Vom folosi AWS CDK si Python in loc de shell script si aws cli.
