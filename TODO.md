@@ -18,7 +18,7 @@ Nu neaparat automat, poate sa putem apasa pe un buton "Build and Deploy", cand v
 5. O pagina cu o "lista de proiecte" per utilizator.
 Dar asta presupuna sa avem login si identity management.
 
-6. Login si Identity Management.
+6. **DONE** Login si Identity Management.
 
 7. GDPR compliance
 
